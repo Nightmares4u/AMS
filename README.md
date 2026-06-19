@@ -1,3 +1,32 @@
+# Treemate AMS
+
+**Appointment Management System — People-Powered. Tech-Enabled.**
+
+`Treemate AMS` is a Treemate product built on a fork of **Easy!Appointments** (`alextselegidis/easyappointments`, GPL-3.0).
+
+- **Target market:** salons, clinics, tutoring centres, and service businesses
+- **Contact:** ams@treemate.us
+- **Stack:** PHP 8.2+ · CodeIgniter 3 · MySQL · Bootstrap 5 / jQuery · FullCalendar
+
+**Treemate** — People-Powered. Tech-Enabled.
+Website: https://treemate.us · Brand colours: Navy `#0A1628`, Teal `#0D9488`, White `#FFFFFF`, Light grey `#F4F6F8` · Headings: Plus Jakarta Sans · Body: Inter
+
+> ⚠️ **Licensing warning:** upstream is **GPL-3.0**, not MIT. Proprietary/on-prem distribution is **blocked** until resolved — see [`docs/license-compliance.md`](docs/license-compliance.md).
+
+### Documentation
+- [Roadmap](docs/roadmap.md)
+- [Architecture](docs/architecture.md)
+- [Multi-tenancy ADR](docs/multi-tenancy.md)
+- [License compliance](docs/license-compliance.md)
+
+Work is tracked in GitHub Issues across Phase 0–3 + Future milestones. **Multi-tenancy (Phase 1) gates Phase 2 and Phase 3.**
+
+
+---
+
+## Upstream project
+
+
 <h1 align="center">
     <br>
     <a href="https://easyappointments.org">
